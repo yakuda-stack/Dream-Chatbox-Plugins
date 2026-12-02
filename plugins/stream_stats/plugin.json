@@ -3,6 +3,7 @@
   "id": "stream_stats",
   "version": "1.2.0",
   "author": "yakuda",
+  "discord_id": "1508103448728440922",
   "description": "Live Twitch and YouTube data in the chatbox: channel name, stream title, viewer count and the newest chat message. Works without any account in the keyless mode (DecAPI for Twitch, the public live page for YouTube) or with the official APIs for full stability and YouTube chat. Each placeholder picks its own platform - Twitch, YouTube or rotating on a timer.",
   "Github": "github.com/yakuda-stack",
   "main": "main.py",

@@ -3,6 +3,7 @@
   "id": "linuxvr_viewshot",
   "version": "1.0.0",
   "author": "yakuda",
+  "discord_id": "1508103448728440922",
   "description": "Shows the translations of LinuxVR-ViewShot (VR photos with a hand-frame gesture on Linux) in your chatbox. Take a photo of a sign in VR, ViewShot translates it, and the translation appears in the chatbox for 2-10 seconds - then the chatbox goes back to what you normally send. Gets the text by OSC (port 9025) or from ViewShot's translation.json. Needs ViewShot 1.0.1+ with Options -> General -> Output switched on.",
   "short_description": "ViewShot translations in the chatbox for a few seconds, then back to normal.",
   "about": {

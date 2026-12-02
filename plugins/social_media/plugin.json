@@ -3,6 +3,7 @@
   "id": "social_media",
   "version": "1.2.0",
   "author": "yakuda",
+  "discord_id": "1508103448728440922",
   "description": "Your handles in the chatbox: Discord, TikTok, Spotify and Instagram - each one switchable on its own. Discord can additionally show the server and the voice channel you are sitting in right now, read live from the local Discord RPC socket (needs a Discord application of your own, no bot and no data leaves your machine except the one-time login). Everything else is plain text you type in once. All entries can rotate on a timer so the line stays short.",
   "Github": "github.com/yakuda-stack",
   "main": "main.py",
